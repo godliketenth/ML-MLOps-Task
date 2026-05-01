@@ -1,0 +1,47 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ---------- IDE / Editor ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ---------- OS ----------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------- Docker ----------
+# Ignore docker-compose override (if any)
+docker-compose.override.yml
+
+# ---------- Task / Assignment files (not part of the deliverable) ----------
+*.docx
+
+# ---------- Misc ----------
+*.bak
+*.tmp
+*.log.bak
